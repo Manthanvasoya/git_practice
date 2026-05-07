@@ -1,1 +1,3 @@
 i am currently in conflict branch
+
+edited confi file in conflict branch
