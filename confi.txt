@@ -1,2 +1,4 @@
 currently in main branch
 i am currently in conflict branch
+
+confi file merged
