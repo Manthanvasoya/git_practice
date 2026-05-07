@@ -1,1 +1,3 @@
 add main file to main branch
+
+bug 1 fixed
